@@ -1,0 +1,4 @@
+﻿category,actual_units,budget_units,actual_revenue,budget_revenue,forecast_revenue,var_vs_budget,var_vs_budget_pct,var_vs_forecast,var_vs_forecast_pct,volume_variance,price_variance
+Electronics,104622,108034,26904499.88,27784613.52,27522737.80,-880113.64,-3.17,-618237.92,-2.25,-878033.34,-2080.30
+Home & Kitchen,187976,191513,14140237.49,14584834.41,14196598.98,-444596.92,-3.05,-56361.49,-0.40,-269226.29,-175370.63
+Outdoor & Garden,124683,124756,12781373.72,12879282.96,12813335.55,-97909.24,-0.76,-31961.83,-0.25,-6982.81,-90926.43

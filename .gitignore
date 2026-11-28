@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.env.*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Power BI / Excel temp & backups
+*.pbix.bak
+*.pbix.backup
+.pbi/
+~$*
+
+# Generated outputs: data/ and outputs/ are small (<1 MB) and committed so the
+# README results are browsable. Large ad-hoc exports are ignored.
+outputs/scratch/
+*.xlsx

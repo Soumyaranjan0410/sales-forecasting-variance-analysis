@@ -1,0 +1,5 @@
+﻿model,rank,segment_MAE,segment_RMSE,segment_MAPE_pct,PI_coverage_pct,total_MAE,total_RMSE,total_MAPE_pct
+Linear Regression,1,18217.44,23150.90,4.86,86.81,84593.61,99943.39,1.93
+Holt-Winters (ETS),2,20303.13,25276.00,5.42,81.25,86413.93,114886.72,1.86
+SARIMA,3,20427.84,25444.82,5.58,92.36,85915.60,101508.71,1.95
+Seasonal Naive,4,29170.66,35957.66,8.07,79.86,289030.40,311024.79,6.40
